@@ -1,0 +1,370 @@
+{
+  "boeing-747": [
+    {
+      "file": "planes/boeing-747-1.jpg",
+      "title": "Lufthansa Boeing 747-8 D-ABYH MD1.jpg",
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lufthansa_Boeing_747-8_D-ABYH_MD1.jpg"
+    },
+    {
+      "file": "planes/boeing-747-2.jpg",
+      "title": "Lufthansa Boeing 747-8i D-ABYC departing Boston July 2026 2.jpg",
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lufthansa_Boeing_747-8i_D-ABYC_departing_Boston_July_2026_2.jpg"
+    },
+    {
+      "file": "planes/boeing-747-3.jpg",
+      "title": "Air China Boeing 747-8 B-2482 MD1.jpg",
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Air_China_Boeing_747-8_B-2482_MD1.jpg"
+    }
+  ],
+  "boeing-777": [
+    {
+      "file": "planes/boeing-777-1.jpg",
+      "title": "N2333U@PEK (20180202152055).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:N2333U@PEK_(20180202152055).jpg"
+    },
+    {
+      "file": "planes/boeing-777-2.jpg",
+      "title": "Aeroflot SkyTeam livery Boeing 777-300ER takeoff at SVO.jpg",
+      "author": "Parasini",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aeroflot_SkyTeam_livery_Boeing_777-300ER_takeoff_at_SVO.jpg"
+    },
+    {
+      "file": "planes/boeing-777-3.jpg",
+      "title": "Qatar Airways Boeing 777-300ER A7-BEH MD1.jpg",
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Qatar_Airways_Boeing_777-300ER_A7-BEH_MD1.jpg"
+    }
+  ],
+  "boeing-787": [
+    {
+      "file": "planes/boeing-787-1.jpg",
+      "title": "Biman Bangladesh Airlines Boeing 787 Dreamliner 2.jpg",
+      "author": "Jubair Bin Iqbal",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Biman_Bangladesh_Airlines_Boeing_787_Dreamliner_2.jpg"
+    },
+    {
+      "file": "planes/boeing-787-2.jpg",
+      "title": "VN-A868 AIRCRAFT Boeing 787-9 Dreamliner -1.jpg",
+      "author": "Sg1959",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:VN-A868_AIRCRAFT_Boeing_787-9_Dreamliner_-1.jpg"
+    },
+    {
+      "file": "planes/boeing-787-3.jpg",
+      "title": "JA868J AIRCRAFT Boeing 787-9 Dreamliner -1.jpg",
+      "author": "Sg1959",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:JA868J_AIRCRAFT_Boeing_787-9_Dreamliner_-1.jpg"
+    }
+  ],
+  "airbus-a320": [
+    {
+      "file": "planes/airbus-a320-1.jpg",
+      "title": "IndiGo VT-IJB A320neo Mumbai Apr22 R16 05934.jpg",
+      "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:IndiGo_VT-IJB_A320neo_Mumbai_Apr22_R16_05934.jpg"
+    },
+    {
+      "file": "planes/airbus-a320-2.jpg",
+      "title": "Peach Airbus A320neo JA210P at Taoyuan February 2026 1.jpg",
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Peach_Airbus_A320neo_JA210P_at_Taoyuan_February_2026_1.jpg"
+    },
+    {
+      "file": "planes/airbus-a320-3.jpg",
+      "title": "Avianca Airbus A320neo N962AV departing Boston June 2025 2.jpg",
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Avianca_Airbus_A320neo_N962AV_departing_Boston_June_2025_2.jpg"
+    }
+  ],
+  "airbus-a350": [
+    {
+      "file": "planes/airbus-a350-1.jpg",
+      "title": "Virgin Atlantic airbus a350-1000 G-VJAM.jpg",
+      "author": "Adolch",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Virgin_Atlantic_airbus_a350-1000_G-VJAM.jpg"
+    },
+    {
+      "file": "planes/airbus-a350-2.jpg",
+      "title": "Starlux Airbus A350-1000 B-58551 departing Taoyuan February 2026 3.jpg",
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Starlux_Airbus_A350-1000_B-58551_departing_Taoyuan_February_2026_3.jpg"
+    },
+    {
+      "file": "planes/airbus-a350-3.jpg",
+      "title": "British Airways Airbus A350-1000 G-XWBP MD1.jpg",
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:British_Airways_Airbus_A350-1000_G-XWBP_MD1.jpg"
+    }
+  ],
+  "airbus-a380": [
+    {
+      "file": "planes/airbus-a380-1.jpg",
+      "title": "Singapore Airlines Airbus A380 at Sydney Airport room added.jpg",
+      "author": "Damien Aiello, room added by Jebulon",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Singapore_Airlines_Airbus_A380_at_Sydney_Airport_room_added.jpg"
+    },
+    {
+      "file": "planes/airbus-a380-2.jpg",
+      "title": "Air France A380 F-HPJA.jpg",
+      "author": "Joe Ravi",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Air_France_A380_F-HPJA.jpg"
+    },
+    {
+      "file": "planes/airbus-a380-3.jpg",
+      "title": "Airbus A380 with sunset (175372547).jpg",
+      "author": "Chad Ajamian",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Airbus_A380_with_sunset_(175372547).jpg"
+    }
+  ],
+  "cessna-172": [
+    {
+      "file": "planes/cessna-172-1.jpg",
+      "title": "Cessna 172 Skyhawk AGC.jpg",
+      "author": "Firedragon1408",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cessna_172_Skyhawk_AGC.jpg"
+    },
+    {
+      "file": "planes/cessna-172-2.jpg",
+      "title": "Cessna 172S Skyhawk SP (N919EP, cn 172S12378) (7-20-2025).jpg",
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cessna_172S_Skyhawk_SP_(N919EP,_cn_172S12378)_(7-20-2025).jpg"
+    },
+    {
+      "file": "planes/cessna-172-3.jpg",
+      "title": "N79ES 1979 Cessna 182Q Skylane C-N 18266993 - Cessna 172S Skyhawk N623SP (5531571972).jpg",
+      "author": "Tomás Del Coro from Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:N79ES_1979_Cessna_182Q_Skylane_C-N_18266993_-_Cessna_172S_Skyhawk_N623SP_(5531571972).jpg"
+    }
+  ],
+  "f-22-raptor": [
+    {
+      "file": "planes/f-22-raptor-1.jpg",
+      "title": "F-22 Raptor flying at twilight 190728-F-VA182-1014.jpg",
+      "author": "2nd Lt. Samuel Eckholm",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_flying_at_twilight_190728-F-VA182-1014.jpg"
+    },
+    {
+      "file": "planes/f-22-raptor-2.jpg",
+      "title": "F-22 Raptor edit1.jpg",
+      "author": "F-22_Raptor.JPG: Master Sgt. Andy Dunaway",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_edit1.jpg"
+    },
+    {
+      "file": "planes/f-22-raptor-3.jpg",
+      "title": "Lockheed Martin F-22A Raptor JSOH.jpg",
+      "author": "Rob Shenk from Great Falls, VA, USA",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_F-22A_Raptor_JSOH.jpg"
+    }
+  ],
+  "sr-71-blackbird": [
+    {
+      "file": "planes/sr-71-blackbird-1.jpg",
+      "title": "Lockheed SR-71 Blackbird.jpg",
+      "author": "USAF / Judson Brohmer",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Lockheed_SR-71_Blackbird.jpg"
+    },
+    {
+      "file": "planes/sr-71-blackbird-2.jpg",
+      "title": "SR-71 Blackbird afterburn.jpg",
+      "author": "NASA",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:SR-71_Blackbird_afterburn.jpg"
+    },
+    {
+      "file": "planes/sr-71-blackbird-3.jpg",
+      "title": "SR-71 Takeoff with Afterburner Showing Shock Diamonds in Exhaust.jpg",
+      "author": "NASA",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:SR-71_Takeoff_with_Afterburner_Showing_Shock_Diamonds_in_Exhaust.jpg"
+    }
+  ],
+  "b-2-spirit": [
+    {
+      "file": "planes/b-2-spirit-1.jpg",
+      "title": "B-2 Spirit (cropped).jpg",
+      "author": "Staff Sgt. Bennie J. Davis III",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:B-2_Spirit_(cropped).jpg"
+    },
+    {
+      "file": "planes/b-2-spirit-2.jpg",
+      "title": "B-2 Spirit original.jpg",
+      "author": "U.S. Air Force photo/Staff Sgt. Bennie J. Davis III",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:B-2_Spirit_original.jpg"
+    },
+    {
+      "file": "planes/b-2-spirit-3.jpg",
+      "title": "B-2 Spirit Dyess AFB Air Show 2018.jpg",
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:B-2_Spirit_Dyess_AFB_Air_Show_2018.jpg"
+    }
+  ],
+  "an-225-mriya": [
+    {
+      "file": "planes/an-225-mriya-1.jpg",
+      "title": "Antonov Airlines Antonov An-225 Mriya UR-82060 Perth, 2016 (01).JPG",
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Antonov_Airlines_Antonov_An-225_Mriya_UR-82060_Perth,_2016_(01).JPG"
+    },
+    {
+      "file": "planes/an-225-mriya-2.jpg",
+      "title": "Antonov An-225 Mriya, Antonov Design Bureau AN1568013.jpg",
+      "author": "Oleg V. Belyakov - AirTeamImages",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Antonov_An-225_Mriya,_Antonov_Design_Bureau_AN1568013.jpg"
+    },
+    {
+      "file": "planes/an-225-mriya-3.jpg",
+      "title": "Antonov An-225 Beltyukov-1.jpg",
+      "author": "mark steven",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Antonov_An-225_Beltyukov-1.jpg"
+    }
+  ],
+  "il-76": [
+    {
+      "file": "planes/il-76-1.jpg",
+      "title": "Ilyushin Il-76 (8735966613).jpg",
+      "author": "bomberpilot",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ilyushin_Il-76_(8735966613).jpg"
+    },
+    {
+      "file": "planes/il-76-2.jpg",
+      "title": "Russian Air Force Ilyushin Il-76 at Ramstein AB 2007-12-07.jpg",
+      "author": "Senior Airman Melissa Sheffield, USAF",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_Ilyushin_Il-76_at_Ramstein_AB_2007-12-07.jpg"
+    },
+    {
+      "file": "planes/il-76-3.jpg",
+      "title": "76492 Ilyushin IL.76 Gromov Research Institute (7274340542).jpg",
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:76492_Ilyushin_IL.76_Gromov_Research_Institute_(7274340542).jpg"
+    }
+  ],
+  "concorde": [
+    {
+      "file": "planes/concorde-1.jpg",
+      "title": "F-BVFB last commercial flight 05-31-2003 (16092025288).jpg",
+      "author": "Eric Salard",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:F-BVFB_last_commercial_flight_05-31-2003_(16092025288).jpg"
+    },
+    {
+      "file": "planes/concorde-2.jpg",
+      "title": "Concorde 102 G-BOAF, British Airways, Manchester, July 1982. (5499205415).jpg",
+      "author": "Andrew Thomas from Shrewsbury, UK",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Concorde_102_G-BOAF,_British_Airways,_Manchester,_July_1982._(5499205415).jpg"
+    },
+    {
+      "file": "planes/concorde-3.jpg",
+      "title": "1984-10-01 West-Berlin Flughafen Berlin-Tegel Air France Concorde F-BVFA a.jpg",
+      "author": "Lothar Weber",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1984-10-01_West-Berlin_Flughafen_Berlin-Tegel_Air_France_Concorde_F-BVFA_a.jpg"
+    }
+  ],
+  "wright-flyer": [
+    {
+      "file": "planes/wright-flyer-1.jpg",
+      "title": "First flight3.jpg",
+      "author": "John T. Daniels",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:First_flight3.jpg"
+    },
+    {
+      "file": "planes/wright-flyer-2.jpg",
+      "title": "The Wright Brothers; first powered flight HU98267.jpg",
+      "author": "Daniels John T, Kill Devil Hills Life Saving Station",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Wright_Brothers;_first_powered_flight_HU98267.jpg"
+    },
+    {
+      "file": "planes/wright-flyer-3.jpg",
+      "title": "1903 Wright Flyer on launch track before unsuccessful flight attempt 14 December 1903.jpg",
+      "author": "Attributed to Wilbur Wright (1867–1912) and/or Orville Wright (1871–1948).",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_on_launch_track_before_unsuccessful_flight_attempt_14_December_1903.jpg"
+    }
+  ],
+  "douglas-dc-3": [
+    {
+      "file": "planes/douglas-dc-3-1.jpg",
+      "title": "Douglas DC-3 (36140574056).jpg",
+      "author": "Miguel Mendez",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Douglas_DC-3_(36140574056).jpg"
+    },
+    {
+      "file": "planes/douglas-dc-3-2.jpg",
+      "title": "Historic Flight Foundation Douglas DC-3.jpg",
+      "author": "Mcmike0605",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Historic_Flight_Foundation_Douglas_DC-3.jpg"
+    },
+    {
+      "file": "planes/douglas-dc-3-3.jpg",
+      "title": "Douglas DC-3 N983DC FDK MD2.jpg",
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Douglas_DC-3_N983DC_FDK_MD2.jpg"
+    }
+  ],
+  "c-17-globemaster": [
+    {
+      "file": "planes/c-17-globemaster-1.jpg",
+      "title": "C-17 test sortie.jpg",
+      "author": "U.S. Air Force",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:C-17_test_sortie.jpg"
+    },
+    {
+      "file": "planes/c-17-globemaster-2.jpg",
+      "title": "C-17 Globemaster III 4.jpg",
+      "author": "U.S. Air Force photo by Tech Sgt Keith Brown",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:C-17_Globemaster_III_4.jpg"
+    },
+    {
+      "file": "planes/c-17-globemaster-3.jpg",
+      "title": "C-17 Globemaster III above the clouds.jpg",
+      "author": "Airman 1st Class Mitchell Corley",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:C-17_Globemaster_III_above_the_clouds.jpg"
+    }
+  ]
+}
